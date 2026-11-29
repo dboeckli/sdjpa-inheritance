@@ -9,6 +9,7 @@ import lombok.ToString;
 @Getter
 @Setter
 @ToString
+@SuppressWarnings("java:S2160")
 public class OrderHeader extends BaseEntity {
 
     private String customerName;

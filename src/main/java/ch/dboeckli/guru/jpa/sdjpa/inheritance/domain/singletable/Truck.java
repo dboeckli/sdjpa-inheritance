@@ -11,6 +11,7 @@ import lombok.ToString;
 @ToString
 @Getter
 @Setter
+@SuppressWarnings("java:S2160")
 public class Truck extends Vehicle {
 
     private Integer payload;

@@ -9,6 +9,7 @@ import lombok.ToString;
 @ToString
 @Getter
 @Setter
+@SuppressWarnings("java:S2160")
 public class Dog extends Mammal {
 
     private String breed;

@@ -9,6 +9,7 @@ import lombok.ToString;
 @ToString
 @Getter
 @Setter
+@SuppressWarnings("java:S2160")
 public class Guitar extends Instrument {
 
     private Integer numberOfStrings;

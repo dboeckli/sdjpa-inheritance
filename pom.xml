@@ -90,8 +90,7 @@
       <artifactId>spring-boot-starter-data-jpa</artifactId>
     </dependency>
     <!--
-        TODO: Issue with version 2.2.240
-        See: https://github.com/h2database/h2database/issues/4291?utm_source=chatgpt.com
+        h2 is pinned because of https://github.com/h2database/h2database/issues/4291
         -->
     <dependency>
       <groupId>com.h2database</groupId>
